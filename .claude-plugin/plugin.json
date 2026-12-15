@@ -1,0 +1,40 @@
+{
+  "name": "lead-signals",
+  "displayName": "Lead Signals",
+  "version": "0.1.0",
+  "description": "B2B prospecting from live buying signals: companies hiring for the roles you sell to, Shopify stores that fit your offer, and first-touch emails grounded in those facts.",
+  "author": {
+    "name": "LOST END FOUND LTD",
+    "url": "https://apify.com/lost_end_found"
+  },
+  "homepage": "https://github.com/lost-end-found/lead-signals",
+  "repository": "https://github.com/lost-end-found/lead-signals",
+  "license": "MIT",
+  "keywords": [
+    "prospecting",
+    "lead generation",
+    "sales",
+    "hiring signals",
+    "shopify",
+    "outreach",
+    "apify"
+  ],
+  "network": {
+    "hosts": [
+      "mcp.apify.com",
+      "api.apify.com"
+    ]
+  },
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "From console.apify.com > Settings > API & Integrations. The data tools run on your Apify account; the free plan includes monthly credit.",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://github.com/lost-end-found/lead-signals/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/lost-end-found/lead-signals/issues"
+}

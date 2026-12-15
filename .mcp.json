@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "lead-signals-data": {
+      "type": "http",
+      "url": "https://mcp.apify.com?tools=lost_end_found/careers-jobs-feed,lost_end_found/shopify-store-leads,get-dataset-items",
+      "headers": { "Authorization": "Bearer ${user_config.apify_token}" }
+    }
+  }
+}
