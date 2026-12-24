@@ -19,11 +19,6 @@
     "outreach",
     "apify"
   ],
-  "network": {
-    "hosts": [
-      "mcp.apify.com"
-    ]
-  },
   "userConfig": {
     "apify_token": {
       "type": "string",
