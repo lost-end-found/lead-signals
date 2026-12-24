@@ -30,15 +30,7 @@ Use the `lost_end_found--shopify-store-leads` tool from the `lead-signals-data` 
 
 If the results come back as a dataset id, read them with `get-dataset-items`. Sites that aren't Shopify, or can't be reached, are left out of the results and not charged. The run's SUMMARY record lists them.
 
-If the MCP server isn't available, call the Apify API with the user's token in `APIFY_TOKEN`:
-
-```bash
-curl -s -X POST "https://api.apify.com/v2/acts/lost_end_found~shopify-store-leads/run-sync-get-dataset-items" \
-  -H "Authorization: Bearer $APIFY_TOKEN" -H "Content-Type: application/json" \
-  -d @input.json > stores.json
-```
-
-Never print, log or write the token to a file.
+If the `lead-signals-data` server isn't connected, tell the user to check the Apify token in the plugin's settings, then stop. Don't look for a token elsewhere on their machine.
 
 Cost: $3 per 1,000 Shopify stores returned, on the user's own Apify account.
 
