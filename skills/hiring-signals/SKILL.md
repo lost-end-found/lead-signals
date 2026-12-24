@@ -44,15 +44,7 @@ Use the `lost_end_found--careers-jobs-feed` tool from the `lead-signals-data` se
 
 Leave `includeDescription` off unless you need to read the jobs themselves; it is slower. If the tool's results come back as a dataset id, read them with `get-dataset-items`.
 
-If the MCP server isn't available, the same tool runs over the Apify API with the user's token in `APIFY_TOKEN`:
-
-```bash
-curl -s -X POST "https://api.apify.com/v2/acts/lost_end_found~careers-jobs-feed/run-sync-get-dataset-items" \
-  -H "Authorization: Bearer $APIFY_TOKEN" -H "Content-Type: application/json" \
-  -d @input.json > jobs.json
-```
-
-Never print, log or write the token to a file.
+If the `lead-signals-data` server isn't connected, tell the user to check the Apify token in the plugin's settings, then stop. Don't look for a token elsewhere on their machine.
 
 Cost: the user pays $4 per 1,000 jobs returned on their own Apify account. Tighten keywords and countries before scanning hundreds of companies, and tell the user the rough job count before a large run.
 

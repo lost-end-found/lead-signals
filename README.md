@@ -6,7 +6,7 @@
   <a href="#install"><img alt="Claude Code plugin" src="assets/badge-plugin.svg"></a>
   <a href="LICENSE"><img alt="MIT licence" src="assets/badge-licence.svg"></a>
   <a href="https://apify.com/lost_end_found/careers-jobs-feed"><img alt="Jobs data on Apify" src="assets/badge-data.svg"></a>
-  <img alt="Version 0.1.0" src="assets/badge-version.svg">
+  <img alt="Version 0.1.1" src="assets/badge-version.svg">
 </p>
 
 <p align="center"><b>Stop guessing who to email. Ask Claude who is ready to buy, and why.</b></p>
