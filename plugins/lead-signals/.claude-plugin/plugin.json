@@ -1,7 +1,7 @@
 {
   "name": "lead-signals",
   "displayName": "Lead Signals",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "B2B prospecting from live buying signals: companies hiring for the roles you sell to, Shopify stores that fit your offer, and first-touch emails grounded in those facts.",
   "author": {
     "name": "LOST END FOUND LTD",
@@ -29,6 +29,6 @@
     }
   },
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://github.com/lost-end-found/lead-signals/blob/main/PRIVACY.md",
+  "privacyPolicyUrl": "https://github.com/lost-end-found/lead-signals/blob/main/plugins/lead-signals/PRIVACY.md",
   "supportUrl": "https://github.com/lost-end-found/lead-signals/issues"
 }
