@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "lead-signals",
-      "source": "./",
+      "source": "./plugins/lead-signals",
       "description": "Find companies hiring for the roles you sell to, qualify Shopify stores, and draft first-touch emails grounded in real signals.",
       "category": "sales",
       "tags": ["prospecting", "sales", "lead-generation"]

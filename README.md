@@ -6,7 +6,7 @@
   <a href="#install"><img alt="Claude Code plugin" src="assets/badge-plugin.svg"></a>
   <a href="LICENSE"><img alt="MIT licence" src="assets/badge-licence.svg"></a>
   <a href="https://apify.com/lost_end_found/careers-jobs-feed"><img alt="Jobs data on Apify" src="assets/badge-data.svg"></a>
-  <img alt="Version 0.1.1" src="assets/badge-version.svg">
+  <img alt="Version 0.1.2" src="assets/badge-version.svg">
 </p>
 
 <p align="center"><b>Stop guessing who to email. Ask Claude who is ready to buy, and why.</b></p>
@@ -91,7 +91,7 @@ The plugin itself is free. You can also use either tool on its own from Apify, i
 - Nothing is claimed about a company that the data doesn't show.
 - Emails are drafted, never sent. Follow the rules where you sell (for example GDPR and PECR in the UK and EU, or CAN-SPAM in the US), and honour opt-outs.
 
-See [PRIVACY.md](PRIVACY.md) for what goes where.
+See [PRIVACY.md](plugins/lead-signals/PRIVACY.md) for what goes where.
 
 ## Roadmap
 
